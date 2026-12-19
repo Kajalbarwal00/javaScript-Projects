@@ -1,0 +1,30 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Login | The Earth Chronicle</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-card">
+    <p class="auth-eyebrow">The Earth Chronicle</p>
+    <h1>Admin sign in</h1>
+    <p class="auth-intro">Sign in to manage registered travelers.</p>
+    <form name="adminLoginForm" class="auth-form" onsubmit="return validateAdminLogin()">
+      <label for="admin-identifier">Email or username</label>
+      <input id="admin-identifier" type="text" name="identifier" autocomplete="username" required>
+      <label for="admin-password">Password</label>
+      <input id="admin-password" type="password" name="password" autocomplete="current-password" required>
+      <button type="submit">Open admin panel</button>
+    </form>
+    <p class="auth-switch"><a href="html.html">Return to the home page</a></p>
+  </main>
+
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="javascript.js"></script>
+</body>
+</html>

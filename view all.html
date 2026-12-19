@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>travel explorer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+<!--navbar-->
+<nav class="navbar navbar-expand-lg site-navbar">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="data:image/jpeg;base64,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" height="50px" width="63px" alt="Travel Explorer logo"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="html.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="hotels-flights.html">Hotels & Flights</a>
+        </li>
+         <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="tours-packages.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+   Tours & Packages
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="family-tours.html">Family Tours</a></li>
+            <li><a class="dropdown-item" href="honeymoon.html">Honeymoon</a></li>
+             <li><a class="dropdown-item" href="adventure.html">Adventure</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="customized-tours.html">Customized Tours</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="destinations.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+         Destinations
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="india.html">India</a></li>
+            <li><a class="dropdown-item" href="international.html">International</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="book-trip.html">✈️Book Your Trip</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<main class="packages-page">
+  <h1 class="text-center mt-5">Explore More Places</h1>
+  <p class="section-text text-center mx-auto">Discover new landscapes, cultures, and unforgettable experiences with our handpicked travel packages.</p>
+
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-5 g-4 mx-3 mb-5">
+    <div class="col card h-100">
+      <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&auto=format&fit=crop&q=80" alt="Eiffel Tower in Paris">
+      <h5>Paris Tour Packages</h5>
+      <p>Starting From</p>
+      <u>120000</u>
+    </div>
+    <div class="col card h-100">
+      <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&auto=format&fit=crop&q=80" alt="Traditional temple in Kyoto">
+      <h5>Kyoto Tour Packages</h5>
+      <p>Starting From</p>
+      <u>145000</u>
+    </div>
+    <div class="col card h-100">
+      <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=800&auto=format&fit=crop&q=80" alt="Santorini coast and white buildings">
+      <h5>Santorini Tour Packages</h5>
+      <p>Starting From</p>
+      <u>135000</u>
+    </div>
+    <div class="col card h-100">
+      <img src="https://images.unsplash.com/photo-1527668752968-14dc70a27c95?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8U3dpdHplcmxhbmR8ZW58MHx8MHx8fDA%3D" alt="Swiss Alps landscape">
+      <h5>Switzerland Tour Packages</h5>
+      <p>Starting From</p>
+      <u>185000</u>
+    </div>
+    <div class="col card h-100">
+      <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=800&auto=format&fit=crop&q=80" alt="Mountain landscape in New Zealand">
+      <h5>New Zealand Tour Packages</h5>
+      <p>Starting From</p>
+      <u>210000</u>
+    </div>
+    <div class="col card h-100">
+      <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=800&auto=format&fit=crop&q=80" alt="Blue Mosque in Istanbul">
+      <h5>Istanbul Tour Packages</h5>
+      <p>Starting From</p>
+      <u>95000</u>
+    </div>
+    <div class="col card h-100">
+      <img src="https://images.unsplash.com/photo-1518002054494-3a6f94352e9d?w=800&auto=format&fit=crop&q=80" alt="Mountains in Ladakh">
+      <h5>Ladakh Tour Packages</h5>
+      <p>Starting From</p>
+      <u>55000</u>
+    </div>
+    <div class="col card h-100">
+      <img src="https://images.unsplash.com/photo-1606298855672-3efb63017be8?w=800&auto=format&fit=crop&q=80" alt="Green hills in Meghalaya">
+      <h5>Meghalaya Tour Packages</h5>
+      <p>Starting From</p>
+      <u>48000</u>
+    </div>
+    <div class="col card h-100">
+      <img src="https://images.unsplash.com/photo-1599661046289-e31897846e41?w=800&auto=format&fit=crop&q=80" alt="Palace in Udaipur">
+      <h5>Udaipur Tour Packages</h5>
+      <p>Starting From</p>
+      <u>60000</u>
+    </div>
+    <div class="col card h-100">
+      <img src="https://plus.unsplash.com/premium_photo-1661962958462-9e52fda9954d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8QW5kYW1hbnxlbnwwfHwwfHx8MA%3D%3D" alt="Beach in Andaman">
+      <h5>Andaman Tour Packages</h5>
+      <p>Starting From</p>
+      <u>70000</u>
+    </div>
+  </div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="javascript.js"></script>
